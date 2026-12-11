@@ -28,7 +28,7 @@
 
   <ItemGroup>
     <PackageReference Include="Cake.Bridge.DependencyInjection.Testing" Version="2026.12.9.968" />
-    <PackageReference Include="Cake.Testing" Version="7.0.0" />
+    <PackageReference Include="Cake.Testing" Version="7.1.0" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageReference Include="Devlead.Testing.MockHttp" Version="2026.12.9.1167" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
