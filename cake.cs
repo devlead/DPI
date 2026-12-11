@@ -1,5 +1,5 @@
 #!/usr/bin/env dotnet
-#:sdk Cake.Sdk@7.0.0
+#:sdk Cake.Sdk@7.1.0
 #:package xunit.v3.assert@4.0.4
 #:property IncludeAdditionalFiles=./build/*.cs
 using Xunit;
